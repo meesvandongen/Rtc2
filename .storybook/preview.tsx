@@ -16,7 +16,7 @@ const startWorker = async () => {
   const worker = setupWorker()
   await worker.start({
     quiet: true,
-    onUnhandledRequest: 'bypass',
+    onUnhandledFrame: 'bypass',
     serviceWorker: { url: './mockServiceWorker.js' },
   })
   return worker
@@ -143,3 +143,4 @@ const preview: Preview = {
 }
 
 export default preview
+
