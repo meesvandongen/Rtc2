@@ -25,9 +25,7 @@ const config: StorybookConfig = {
   },
   // MSW's worker script is served from here and registered in `preview.tsx`.
   staticDirs: ['../public'],
-  typescript: {
-    reactDocgen: 'react-docgen-typescript',
-  },
 }
 
 export default config
+
