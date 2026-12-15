@@ -82,12 +82,6 @@ const preview: Preview = {
       source: { type: 'code' },
       codePanel: true,
     },
-    options: {
-      // The prose docs first, then the story sections. Everything inside each
-      // is numbered in its title, so alphabetical order is already the
-      // intended one.
-      storySort: { order: ['Docs', 'DataTable'] },
-    },
   },
   globalTypes: {
     theme: {

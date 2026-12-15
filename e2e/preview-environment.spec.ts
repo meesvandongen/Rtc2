@@ -74,7 +74,9 @@ test('a UI-libraries story survives being opened from another story', async ({ p
   const preview = page.frameLocator('#storybook-preview-iframe')
   await expect(preview.locator('.rtc-root').first()).toBeVisible({ timeout: 30_000 })
 
-  await page.locator('#storybook-explorer-tree').getByText('15 UI Libraries').first().click()
+  const search = page.getByRole('searchbox', { name: 'Search for components' })
+  await search.fill('BuiltInPrimitives')
+  await page.getByRole('option', { name: /Built In Primitives/ }).click()
   await expect(preview.locator('.rtc-root').first()).toBeVisible({ timeout: 30_000 })
   await expect(preview.locator('thead th[data-rtc-column-id="firstName"]').first()).toContainText(
     'First name',
@@ -82,3 +84,6 @@ test('a UI-libraries story survives being opened from another story', async ({ p
 
   expect(errors).toEqual([])
 })
+
+
+
