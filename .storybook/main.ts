@@ -25,6 +25,7 @@ const config: StorybookConfig = {
   },
   // MSW's worker script is served from here and registered in `preview.tsx`.
   staticDirs: ['../public'],
+  storySorts: [{ order: ['Docs', 'DataTable'] }],
 }
 
 export default config
