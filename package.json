@@ -117,9 +117,9 @@
     "@emotion/styled": "^11.14.1",
     "@internationalized/date": "^3.12.4",
     "@lolmath/ui": "^9.2.0",
-    "@mantine/core": "9.9.1",
-    "@mantine/dates": "9.9.1",
-    "@mantine/hooks": "9.9.1",
+    "@mantine/core": "9.9.2",
+    "@mantine/dates": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "@mui/material": "^9.2.0",
     "@playwright/test": "^1.62.0",
     "@radix-ui/react-checkbox": "^1.3.11",
@@ -158,7 +158,7 @@
     "data-table",
     "component-library"
   ],
-  "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9",
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0",
   "engines": {
     "node": ">=20"
   }
